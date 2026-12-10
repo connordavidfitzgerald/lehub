@@ -30,7 +30,7 @@ const TRAP = 'b_6da6ef9a2de17cfdceb029edc_d52d6ac267'
 const INSTAGRAM = 'https://www.instagram.com/theclimatejusticeorganizinghub'
 const FACEBOOK = 'https://www.facebook.com/climatejusticeorganizingHUB'
 const TESTIMONIAL_FORM =
-  'https://cryptpad.fr/form/#/3/form/view/65931ccc0fee9528dc5bce72b3bdf6f5/'
+  'https://cryptpad.fr/form/#/2/form/view/oTVCoAoEMPIOGk9k7PM3m0mBG2v240fDGeoqrtT8Hao/'
 
 // ─── Languages ──────────────────────────────────────────────────────────────
 
@@ -695,8 +695,8 @@ const reports = (assets) => [
     cover: img(assets, 'report-2.png'),
     title: str('Towards Community Power', 'Towards Community Power'),
     subtitle: text(
-      'Understanding the Needs of Climate Justice Organizers in Canada',
-      'Comprendre les besoins des personnes qui organisent pour la justice climatique au Canada',
+      'Developing Strategic Capacity and Cultivating Collective Care: Towards Community Power',
+      'Developing Strategic Capacity and Cultivating Collective Care: Towards Community Power',
     ),
     author: str('by Amanda Harvey-Sànchez', 'par Amanda Harvey-Sànchez'),
     pdf: str(
